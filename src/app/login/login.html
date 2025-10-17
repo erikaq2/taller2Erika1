@@ -1,0 +1,95 @@
+<div class="loginContenedor">
+  <article class="login">
+    <p *ngIf="errorMessage" style="color: red">{{ errorMessage }}</p>
+    <p>DashLogin</p>
+    <form (ngSubmit)="onLogin()">
+      <label for="">Name</label>
+      <input type="text" [(ngModel)]="username" name="username" required />
+      <label for="">Password</label>
+      <input type="password" [(ngModel)]="password" name="password" required />
+      <button type="submit">Login</button>
+      
+    </form>
+
+  </article>
+</div>
+
+<style>
+
+    
+  p {
+    font-weight: bold;
+    font-size: 1.7rem;
+    color: #9a9393;
+  }
+
+  input {
+    width: 15rem;
+    height: 2rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    padding-left: 1rem;
+    font-weight: bold;
+  }
+
+  label {
+    font-weight: bold;
+    color: #9a9393;
+  }
+
+  .loginContenedor {
+    width: 100vw;
+    height: 100%;
+    display: flex;
+    background: #333;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .login {
+    width: 20rem;
+    height: 25rem;
+    border-radius: 10px;
+    background: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    background: #333;
+    border: 1px solid black;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.6s ease-in-out;
+  }
+  form {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 18rem;
+    height: 12rem;
+    background: #383838;
+    border: 1px solid black;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    transition: all 0.6s ease-in-out;
+  }
+  .login:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px rgba(0, 200, 255, 0.6); /* Brillo azul */
+    border: 1px solid rgba(0, 200, 255, 0.5);
+    cursor: pointer;
+  }
+  form:hover {
+    border: 1px solid rgba(0, 200, 255, 0.5);
+  }
+  button {
+    width: 5rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    height: 2rem;
+  }
+</style>

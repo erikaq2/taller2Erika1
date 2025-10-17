@@ -1,0 +1,62 @@
+<div class="header">
+  <div class="button">
+     <h1>DashBoard</h1>
+     <button type="submit" (click)="logout()">Logout</button>
+  </div>
+ 
+    <nav>
+      <a routerLink="/login" routerLinkActive="active">Login</a>
+      <a routerLink="/users" routerLinkActive="active">Users</a>
+      <a routerLink="/post" routerLinkActive="active">Post</a>
+    </nav>
+
+</div>
+
+<style>
+
+  button {
+    width: 5rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    height: 2rem;
+    
+  }
+  .button{
+    /* justify-content: center; */
+    align-items: center;
+    /* background-color: green; */
+    display: flex;
+    gap: 2rem;
+    width: 26rem;
+  }
+  .header {
+    height: 3rem;
+    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid black;
+
+  }
+
+  nav {
+    display: flex;
+    gap: 1.4rem;
+    padding-right: 1rem;
+  }
+
+  a {
+    list-style: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+  }
+
+  h1 {
+    padding-left: 1rem;
+    
+  }
+</style>
